@@ -3,58 +3,58 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>NutriCampo - Login</title>
+  <title>NutriCampo - Inicio</title>
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 </head>
 <body>
-  <!-- Header de la página -->
-  <nav class="py-2 bg-primary-text-white border-bottom">
-    <nav class="py-2 bg-body-tertiary border-bottom">
-        <section class="container d-flex flex-wrap">
-          <ul class="nav me-auto">
-            <li class="nav-item"><a href="index.html" class="nav-link link-body-emphasis px-2 active" aria-current="page">Inicio</a></li>
-            <li class="nav-item"><a href="contacto.html" class="nav-link link-body-emphasis px-2">Contacto</a></li>
-            <li class="nav-item"><a href="tienda.html" class="nav-link link-body-emphasis px-2">Tienda</a></li>
-            <li class="nav-item"><a href="preguntasfrecuentes.html" class="nav-link link-body-emphasis px-2">Preguntas Frencuentes</a></li>
-          </ul>
-          <ul class="nav">
-            <li class="nav-item"><a href="login.html" class="nav-link link-body-emphasis px-2">Login Admin</a></li>
-          </ul>
-    </section>
-  </nav>
-  <header class="py-3 mb-4 border-bottom bg-success text-white">
+  <!-- Header superior -->
+  <header class="py-3 border-bottom bg-success text-white">
     <section class="container d-flex flex-wrap justify-content-center">
-      <a href="/" class="d-flex align-items-center mb-3 mb-lg-0 me-lg-auto link-body-emphasis text-decoration-none text-white">
-        <svg class="bi me-2" width="40" height="32" aria-hidden="true">
-          <use xlink:href="#bootstrap" />
-        </svg>
-        <img src="Imagenes/logonutricampo.png" alt="Nutri Campo" style="height: 120px;" />
+      <a href="index.html" class="d-flex align-items-center mb-3 mb-lg-0 me-lg-auto text-white text-decoration-none">
+        <img src="Imagenes/logonutricampo.png" alt="Nutri Campo" style="height: 100px; width: 100;" />
       </a>
     </section>
   </header>
+
+  <!-- Barra de navegación -->
+  <nav class="py-2 bg-primary text-white border-bottom">
+    <section class="container d-flex flex-wrap justify-content-between">
+      <ul class="nav me-auto">
+        <li class="nav-item"><a href="index.html" class="nav-link text-white px-2 active">Inicio</a></li>
+        <li class="nav-item"><a href="contacto.html" class="nav-link text-white px-2">Contacto</a></li>
+        <li class="nav-item"><a href="tienda.html" class="nav-link text-white px-2">Tienda</a></li>
+        <li class="nav-item"><a href="preguntasfrecuentes.html" class="nav-link text-white px-2">Preguntas Frecuentes</a></li>
+      </ul>
+      <ul class="nav">
+        <a href="login.html" class="btn btn-outline-light btn-sm px-3">Login Admin</a>
+      </ul>
+    </section>
+  </nav>
   
   <!--Hero 1 -->
+  <main>
   <div class="container my-5">
-    <div class="row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg">
-      <div class="col-lg-7 p-3 p-lg-5 pt-lg-3">
-        <h1 class="display-4 fw-bold lh-1 text-body-emphasis">NutriCampo: Potencia tu cosecha</h1>
-        <p class="lead">
-          En NutriCampo nos dedicamos a ofrecer fertilizantes de alta calidad y herramientas agrícolas confiables que ayudan a pequeños y grandes productores a mejorar sus cultivos. Nuestro compromiso es impulsar la productividad del campo con productos accesibles, asesoría especializada y soluciones sostenibles.
-        </p>
-        <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3">
-          <a href="tienda.html" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold">Tienda</a>
-          <a href="preguntasfrecuentes.html" class="btn btn-outline-secondary btn-lg px-4">Preguntas Frecuentes</a>          
-        </div>
-      </div>
-      <div class="col-lg-4 offset-lg-1 p-0 overflow-hidden shadow-lg">
-        <img class="rounded-lg-3" src="https://images.unsplash.com/photo-1600691537873-9a391d3a0b36?auto=format&fit=crop&w=720&q=80" alt="Fertilizantes y herramientas agrícolas" width="720">
+  <div class="row p-4 pb-0 pe-lg-0 pt-lg-5 align-items-center rounded-3 border shadow-lg">
+
+    <div class="col-lg-7 p-3 p-lg-5 pt-lg-3">
+      <h1 class="display-4 fw-bold lh-1 text-body-emphasis">NutriCampo: Potencia tu cosecha</h1>
+      <p class="lead">
+        En NutriCampo nos dedicamos a ofrecer fertilizantes de alta calidad y herramientas agrícolas confiables que ayudan a pequeños y grandes productores a mejorar sus cultivos. Nuestro compromiso es impulsar la productividad del campo con productos accesibles, asesoría especializada y soluciones sostenibles.
+      </p>
+      <div class="d-grid gap-2 d-md-flex justify-content-md-start mb-4 mb-lg-3">
+        <a href="tienda.html" class="btn btn-primary btn-lg px-4 me-md-2 fw-bold">Tienda</a>
+        <a href="preguntasfrecuentes.html" class="btn btn-outline-secondary btn-lg px-4">Preguntas Frecuentes</a>
       </div>
     </div>
-  </div>
-  <h1 class="visually-hidden">Features examples</h1>
-  
 
+    <div class="col-lg-5 p-0 overflow-hidden shadow-lg d-flex">
+      <img src="Imagenes/agricultura4.png"
+          class="img-fluid w-100 h-100 object-fit-cover"   
+          alt="Fertilizantes y herramientas agrícolas">
+    </div>
+  </div>
+</div>
     <!--Caracteristicas-->
     <div class="container px-4 py-5" id="featured-3">
       <h2 class="pb-2 border-bottom">¿Por qué elegir NutriCampo?</h2>
@@ -90,7 +90,7 @@
           </div>
           <h3 class="fs-2 text-body-emphasis">Compromiso con la sostenibilidad</h3>
           <p>Promovemos prácticas agrícolas responsables mediante productos amigables con el medio ambiente, apoyando el desarrollo sustentable del campo chileno.</p>
-          <a href="nosotros.html" class="icon-link">
+          <a href="preguntasfrecuentes.html" class="icon-link">
             Conoce más
             <svg class="bi" aria-hidden="true"><use xlink:href="#chevron-right"/></svg>
           </a>
@@ -118,14 +118,14 @@
         <div class="container">
           <footer class="py-3 my-4">
             <ul class="nav justify-content-center border-bottom pb-3 mb-3">
-              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Home</a></li>
-              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Features</a></li>
-              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">Pricing</a></li>
-              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">FAQs</a></li>
-              <li class="nav-item"><a href="#" class="nav-link px-2 text-body-secondary">About</a></li>
+              <li class="nav-item"><a href="index.html" class="nav-link px-2 text-body-secondary">Inicio</a></li>
+              <li class="nav-item"><a href="contacto.html" class="nav-link px-2 text-body-secondary">Contacto</a></li>
+              <li class="nav-item"><a href="tienda.html" class="nav-link px-2 text-body-secondary">Tienda</a></li>
+              <li class="nav-item"><a href="preguntasfrecuentes.html" class="nav-link px-2 text-body-secondary">Preguntas Frecuentes</a></li>
             </ul>
-            <p class="text-center text-body-secondary">&copy; 2025 Company, Inc</p>
+            <p class="text-center text-body-secondary">&copy; 2025 NutriCampo</p>
           </footer>
         </div>
+      </main>
   </body>
 </html>
